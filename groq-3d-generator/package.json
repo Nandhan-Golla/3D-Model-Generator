@@ -1,0 +1,39 @@
+{
+  "name": "groq-3d-generator",
+  "version": "1.0.0",
+  "description": "A 3D model generator utilizing Groq Cloud for inference.",
+  "main": "src/server/index.ts",
+  "scripts": {
+    "start": "ts-node src/server/index.ts",
+    "build": "tsc",
+    "test": "jest"
+  },
+  "dependencies": {
+    "express": "^4.17.1",
+    "axios": "^0.21.1",
+    "three": "^0.126.0"
+  },
+  "devDependencies": {
+    "typescript": "^4.1.2",
+    "ts-node": "^9.1.1",
+    "jest": "^26.6.0",
+    "@types/jest": "^26.0.0",
+    "@types/node": "^14.14.31",
+    "@types/express": "^4.17.11",
+    "ts-jest": "^26.5.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/groq-3d-generator.git"
+  },
+  "keywords": [
+    "3D",
+    "model",
+    "generator",
+    "Groq",
+    "cloud",
+    "inference"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}

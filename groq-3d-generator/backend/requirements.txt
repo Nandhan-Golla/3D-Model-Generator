@@ -1,0 +1,9 @@
+Flask
+fastapi
+boto3
+numpy
+pydantic
+uvicorn
+requests
+pytest
+moto
